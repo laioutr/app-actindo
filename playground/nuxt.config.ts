@@ -7,7 +7,6 @@ import srcModule from '../src/module';
 
 export default defineNuxtConfig({
   modules: [
-    '@pinia/nuxt', // Added to show in devtools
     // frontend-core must set up before this app: it copies each `laioutrrc.json`
     // app entry's `config` onto `nuxt.options[<app name>]`, and this module reads
     // that key into its runtime config during its own setup. Listed first, the
